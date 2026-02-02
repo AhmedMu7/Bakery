@@ -1,0 +1,463 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.pages a{
+    text-decoration: none;
+    color: black;
+}
+
+.pages-list .page-option{
+    display: inline-block;
+    padding-left: 20px;
+    font-size: 18px;
+    color: black;
+}
+
+.nav-bar-container{
+    background-color: white;
+    padding-bottom: 10px;
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+}
+
+
+.nav-bar{
+    left: 9%;
+    width: 85%;
+    margin: auto;
+}
+
+
+.section1{
+    width: 100%;    
+    background-image: url('Bakery_images/images/drew-coffman-1872.jpg');
+    background-size:cover;
+    height: 750px;  
+}
+
+
+.navimg-container{
+    margin-top:5px;
+    display: inline-block;
+    
+}
+
+.nav-img{
+   padding-left: 40px;
+   width: 170px;
+   padding-top: 5px;
+}
+
+.pages-list{
+    margin-top: 1px;
+    position: absolute;
+    padding-left:40%;
+    font-family: "Alegreya", serif;
+    display:inline-block;
+}
+
+
+.welcome{
+    width: fit-content;  
+    height: fit-content; 
+    position: absolute;
+    top: 100;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    text-align: center;
+}
+
+
+.wel-title{
+    margin: 0px;
+    font-size: 76px;
+    font-family: "Alegreya", serif;
+    font-weight: lighter;
+    color: white;
+}
+
+.wel-cont{
+    padding-top: 15px;
+    color: white;
+    font-family: "Alegreya", serif;
+    font-weight: lighter;
+    font-size: 24px;;
+}      
+
+.btn-learn{
+    padding: 20px;
+    font-family: "Alegreya sans";
+    font-weight: bold;
+    width: 120px;
+    font-size: 16px;
+    color: white;
+    background-color: #8E7754;
+    border-style: hidden;
+    border-radius: 5px;
+    margin-right: 10px;
+    transition: 0.5s;
+
+}
+
+.btn-learn:hover{
+    color: black;
+    background-color: white;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.btn-contact{
+    padding: 20px;
+    font-family: "Alegreya sans";
+    font-weight: bold;
+    width: 120px;
+    font-size: 16px;
+    color: white;
+    border-radius: 5px;
+    border-style: solid;
+    background:transparent;
+    border-color: white;
+    transition: 0.3s;
+
+}
+
+
+.btn-contact:hover{
+    color: black;
+    background-color: white;
+    transition: 0.5s;
+    cursor: pointer;
+
+}
+
+
+
+.section1-btn{
+    margin-top: 30px;
+    text-align: center;
+}
+
+
+.section2{
+    width: 80%; 
+    margin: auto;
+}
+
+
+.section2-img{
+    display: inline-block;
+    width: 45%;
+    margin-right: 30px;
+}
+
+.who-we-are{
+    display: inline-block;
+    width: 37%;
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.img2{
+    width: 100%;
+}
+
+
+.who-we-are-title{
+
+    font-family: "Alegreya", serif;
+    font-weight: lighter;
+    font-size: 36px;
+}
+
+
+.who-we-are-content{
+
+    color: #686868;
+    font-family: "Alegreya sans"; 
+    font-size: 17px;
+    font-weight:normal;
+    line-height: 30px;
+}
+
+
+
+ul li{
+    color: #686868;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+ul{
+    font-family: "Alegreya sans"; 
+    font-size: 17px;
+    font-weight:normal;
+    line-height: 30px;
+    text-decoration: none;
+    list-style: none;
+    padding: 0;
+}
+
+
+.list-icon{  
+    border:#d0cbc4 1px solid;
+    border-radius: 50%;
+    width: 40px;
+    margin-right: 10px;
+}
+
+
+.section3-container{
+    background-color: #F8F8F8;
+}
+
+.section3{
+    width: 80%; 
+    margin: auto;
+    height:600px;   
+    position: relative;
+    top: 15px;
+}
+
+.our-location{
+    display: inline-block;
+    width: 46%;
+    position: absolute;
+    left: 0;
+    top:25%;
+}
+
+
+.our-location-title{
+    font-family: "Alegreya", serif;
+    font-weight: lighter;
+    font-size: 36px;
+}
+
+.our-location-content{
+    color: #686868;
+    font-family: "Alegreya sans"; 
+    font-size: 17px;
+    font-weight:normal;
+    line-height: 30px;
+}
+
+.section3-img{
+    display: inline-block;
+    width: 45%;
+    position: absolute;
+    right: 0;
+    top: 10%;
+}
+
+.img3{
+    width: 100%;
+}
+
+
+.section4{
+    margin: auto;
+    width: 80%;
+}
+
+
+.item{
+    width: 31%;
+    float: left;
+    margin-left: 28px;
+}
+
+.baking-img{
+    width: 100%;
+}
+
+.section4-title{
+    font-family: "Alegreya", serif;
+    font-weight: lighter;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.section4-subtitle{
+    text-align: center;
+    margin-bottom: 40px;
+    color: #686868;
+    font-family: "Alegreya sans"; 
+    font-size: 17px;
+}
+
+
+.clear-fix{
+    clear: both;
+}
+
+
+.item h3{
+    text-align: center;
+    font-family: "Alegreya", serif;
+    font-size: 22px;
+    font-weight: lighter;
+}
+
+.item p{
+    text-align: center;
+    color: #686868;
+    font-family: "Alegreya sans"; 
+    font-size: 17px;
+    line-height: 30px;  
+}
+
+
+.section5-contanier{
+    background-color: #F8F8F8;
+}
+
+.section5{
+    margin: auto;
+    width: 80%;
+    height: 600px;
+    position: relative;
+    top: 40px;
+}
+
+
+.contact-info{
+    width: 47%;
+    float: left;
+    
+}
+
+.contact-info h2{
+    font-family: "Alegreya", serif;
+    font-size: 32px;
+    font-weight: lighter;
+}
+
+.contact-info h3{
+    color: #686868;
+    font-family: "Alegreya sans";
+    font-weight: normal; 
+    font-size: 17px;
+    line-height: 30px;  
+}
+
+.contact-info .list-icon{
+    background-color: #8E7754;
+}
+
+.map{
+    position: absolute;
+    right: 0;
+    top: 40px;
+}
+
+
+
+.section6-container{
+    background-color: #403D38;
+}
+
+
+.section6{
+    padding-top: 40px;
+    margin: auto;
+    width: 80%;
+    height: 400px;
+    padding-left: 25px;
+}
+
+
+.section6-item{
+    width: 23%;
+    float: left;
+    position: relative;
+    margin-right: 20px;
+}
+
+
+
+.section6 h3{
+    font-family: "Alegreya", serif;
+    font-size: 18px;
+    font-weight: lighter;
+    color: white;
+}
+
+
+.section6 p {
+    color: #969390;
+    font-family: "Alegreya sans"; 
+    font-size: 16px;
+    font-weight:normal;
+    line-height: 30px;
+}
+
+
+
+.section6-item li{
+    color: #969390;
+    margin-left: 15px;
+    font-size: 16px;
+    padding: 0;
+    border-bottom: rgb(207, 204, 202, 0.1) 1px solid;
+}
+
+.arrow-icon{
+    margin-top: 7px;
+    left: 0px;
+    position: absolute;
+    width: 15px;
+}
+
+.section6-item .icon{
+    position: absolute;
+    left: 0;
+    width: 40px;
+}
+
+.section6-item .cont-details{
+    margin-left: 40px;
+
+}
+
+
+
+.footer{
+    text-align: center;
+    background-color: #353330;
+    height: 320px;
+}
+
+.footer-img{
+    margin-top: 50px;
+    width: 350px;
+}
+
+
+.footer p{
+    margin-top: 30px;
+    font-family: "Alegreya sans"; 
+    color: #969390;
+    font-size: 15px;
+}
+
+.footer-icon{
+    margin-top: 10px;
+    width: 40px;
+    background-color: #4e4a46;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+
+.footer li{
+    position: relative;
+    left:43.8%;
+   float: left;
+}
